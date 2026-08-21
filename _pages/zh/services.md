@@ -38,9 +38,10 @@ nav_order: 4
 - 2021 年心理情景剧大赛三等奖。
 - 2022 年五四红旗团支部、省优秀班级等集体荣誉。
 
-## 学术服务
+## 审稿与学术服务
 
-- 低空具身智能、电磁频谱具身智能管控、无线通信、机器人与人工智能相关期刊和会议审稿。
+- **期刊审稿：** *Reliability Engineering & System Safety*；*IEEE Internet of Things Journal*（IEEE IoTJ）。
+- **会议审稿：** 无线通信与信号处理国际会议（International Conference on Wireless Communications and Signal Processing，WCSP）。
 - 面向协同射频定位的研究代码整理、基准构建与可复现实验维护。
 
 ## 社会与志愿服务

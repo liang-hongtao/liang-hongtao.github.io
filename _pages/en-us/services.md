@@ -38,9 +38,10 @@ nav_order: 4
 - Third Prize, Psychology Drama Competition, 2021.
 - May Fourth Red Flag Youth League Branch and Provincial Excellent Class team recognitions, 2022.
 
-## Academic Service
+## Peer Review and Academic Service
 
-- Reviewer for journals and conferences in low-altitude embodied intelligence, embodied intelligence for electromagnetic spectrum management and control, wireless communications, robotics, and artificial intelligence.
+- **Journal reviewer:** *Reliability Engineering & System Safety*; *IEEE Internet of Things Journal* (IEEE IoTJ).
+- **Conference reviewer:** International Conference on Wireless Communications and Signal Processing (WCSP).
 - Research code organization, benchmark preparation, and reproducible experiment maintenance for cooperative RF localization.
 
 ## Community Service
