@@ -19,7 +19,7 @@
             {% if site.data.venues[entry.abbr].url %}
               <a href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>
             {% else %}
-              <div>{{- entry.abbr -}}</div>
+              <div{% if entry.abbr == 'TMC' %} class="text-white"{% endif %}>{{- entry.abbr -}}</div>
             {% endif %}
           </abbr>
         {% else %}
