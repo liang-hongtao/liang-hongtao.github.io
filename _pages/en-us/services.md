@@ -10,6 +10,7 @@ nav_order: 4
 
 ## Selected Honors
 
+- **2026** **Grand Prize**, AI Finals, China Youth Science and Technology Innovation Challenge (揭榜挂帅), for our team project [Jushen Zhixun](/projects/jushen-zhixun/).
 - **2026** IEEE ICC Best Paper Award, for *RF-Vision Fusion Non-Cooperative UAV Detection and Identification for Low-Altitude Security*.
 - **2025** Outstanding Achievement Award, 14th "Tiangong Cup" Graduate Innovation Experiment Competition, for *Multimodal Perception-Driven Embodied UAV Autonomous Navigation System*.
 - **2025** Third Prize, Mission Skills Division, Aircraft Application Skills Competition, 10th International UAV Innovation Grand Prix, for the *Xihe* team entry.
