@@ -680,12 +680,15 @@ footer.sticky-bottom {
 .projects {
   a {
     text-decoration: none;
+  }
 
-    &:hover {
-      .card-title {
-        color: var(--global-theme-color);
-      }
-    }
+  .card:hover .card-title {
+    color: var(--global-theme-color);
+  }
+
+  .project-resource {
+    position: relative;
+    z-index: 2;
   }
 
   .card {

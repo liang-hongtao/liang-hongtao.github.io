@@ -38,7 +38,7 @@ blog:
 categories:
   fun: 趣味
   research: 研究
-  software: 软件
+  software: 数据集与软件
   work: 工作
 citation:
   bibtex: "或使用以下 BibTeX 条目："
