@@ -14,6 +14,9 @@
           </h3>
           <p class="card-text">{{ project.description }}</p>
           <div class="row ml-1 mr-1 p-0">
+            {% if project.doi %}
+              <a class="project-resource mr-3" href="https://doi.org/{{ project.doi }}">{{ project.venue | default: "DOI" }}</a>
+            {% endif %}
             {% if project.arxiv %}
               <a class="project-resource mr-3" href="https://arxiv.org/abs/{{ project.arxiv }}">arXiv</a>
             {% endif %}
