@@ -1,41 +1,28 @@
-<div class="col mb-4">
-  {% assign project_thumbnail_alt = site.data[site.active_lang].strings.projects.thumbnail %}
-  <div class="card h-100 hoverable">
-    <div class="row no-gutters">
-      {% if project.img %}
-        <div class="col-md-6">
-          {% include figure.liquid loading="eager" path=project.img sizes="(min-width: 768px) 156px, 50vw" alt=project_thumbnail_alt class="card-img" %}
-        </div>
+{% assign code_projects = site.projects | sort: "importance" %}
+{% assign project_label = "Project page" %}
+{% if site.active_lang == 'zh' %}{% assign project_label = "项目主页" %}{% endif %}
+<div class="research-list">
+  {% for project in code_projects %}
+    {% unless project.github and project.github != blank %}{% continue %}{% endunless %}
+    {% assign project_url = project.url | relative_url %}
+    {% if project.redirect %}{% assign project_url = project.redirect %}{% endif %}
+    <article class="research-entry">
+      {% if project.illustration %}
+        <a class="research-art" href="{{ project_url }}" tabindex="-1" aria-hidden="true">
+          <img src="{{ '/assets/img/projects/' | append: project.illustration | relative_url }}" alt="" width="480" height="270">
+        </a>
       {% endif %}
-      <div class="{% if project.img %}col-md-6{% else %}col-md-12{% endif %}">
-        <div class="card-body">
-          <h3 class="card-title">
-            <a class="stretched-link text-reset" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">{{ project.title }}</a>
-          </h3>
-          <p class="card-text">{{ project.description }}</p>
-          <div class="row ml-1 mr-1 p-0">
-            {% if project.doi %}
-              <a class="project-resource mr-3" href="https://doi.org/{{ project.doi }}">{{ project.venue | default: "DOI" }}</a>
-            {% endif %}
-            {% if project.arxiv %}
-              <a class="project-resource mr-3" href="https://arxiv.org/abs/{{ project.arxiv }}">arXiv</a>
-            {% endif %}
-            {% if project.github %}
-              <div class="github-icon">
-                <div class="icon" data-toggle="tooltip" title="{{ site.data[site.active_lang].strings.projects.code_repository }}">
-                  <a class="project-resource" href="{{ project.github }}" aria-label="GitHub"><i class="fa-brands fa-github gh-icon"></i></a>
-                </div>
-                {% if project.github_stars %}
-                  <span class="stars" data-toggle="tooltip" title="{{ site.data[site.active_lang].strings.projects.github_stars }}">
-                    <i class="fa-solid fa-star"></i>
-                    <span id="{{ project.github_stars }}-stars"></span>
-                  </span>
-                {% endif %}
-              </div>
-            {% endif %}
-          </div>
+      <div class="research-copy">
+        <div class="research-meta">{{ project.topic | default: project.category }}{% if project.venue %}<span>{{ project.venue }}</span>{% elsif project.arxiv %}<span>arXiv</span>{% endif %}</div>
+        <h2><a href="{{ project_url }}">{{ project.title }}</a></h2>
+        <p>{{ project.summary | default: project.description }}</p>
+        <div class="research-links">
+          <a href="{{ project_url }}">{{ project_label }} <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+          <a href="{{ project.github }}"><i aria-hidden="true" class="fa-brands fa-github"></i> GitHub</a>
+          {% if project.doi %}<a href="https://doi.org/{{ project.doi }}">{% if site.active_lang == 'zh' %}论文{% else %}Paper{% endif %}</a>{% endif %}
+          {% if project.arxiv %}<a href="https://arxiv.org/abs/{{ project.arxiv }}">arXiv</a>{% endif %}
         </div>
       </div>
-    </div>
-  </div>
+    </article>
+  {% endfor %}
 </div>

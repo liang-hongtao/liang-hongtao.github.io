@@ -4,6 +4,9 @@ layout: page
 title: ECDNet
 description: After each UAV measurement, ECDNet updates spectrum maps for four frequency bands and uses them to choose where to sample next.
 importance: 0.5
+illustration: ecdnet.svg
+topic: Spectrum mapping
+summary: A UAV updates maps of four frequency bands as it flies, using each new measurement to choose where to sample next.
 category: research
 redirect: https://lht-research.github.io/ecdnet/
 github: https://github.com/lht-research/ECDNet

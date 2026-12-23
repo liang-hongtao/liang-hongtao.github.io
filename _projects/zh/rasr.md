@@ -4,6 +4,9 @@ layout: page
 title: RASR
 description: RASR 从无人机当前视角和目标视角的两张图像中估计飞行距离和航向，帮助无人机飞向目标位置。
 importance: 0.75
+illustration: rasr.svg
+topic: 视觉导航
+summary: 从当前视角和目标视角的两张图像中估计航向与实际飞行距离，并根据目标远近校正尺度误差。
 category: research
 github: https://github.com/lht-research/rasr-pairuav
 arxiv: "2607.09815"

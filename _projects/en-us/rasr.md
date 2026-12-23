@@ -4,6 +4,9 @@ layout: page
 title: RASR
 description: RASR estimates how far a UAV should fly and in which direction from a pair of images showing its current and target views.
 importance: 0.75
+illustration: rasr.svg
+topic: Visual navigation
+summary: RASR estimates flight distance and heading from two images, correcting scale errors according to the estimated range.
 category: research
 github: https://github.com/lht-research/rasr-pairuav
 arxiv: "2607.09815"

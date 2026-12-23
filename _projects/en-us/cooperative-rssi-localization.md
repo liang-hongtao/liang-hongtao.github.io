@@ -5,7 +5,6 @@ title: Cooperative RSSI Localization
 description: Cooperative RSSI localization algorithms, baselines, metrics, and reproducible experiments supporting embodied intelligence for electromagnetic spectrum management and control.
 importance: 1
 category: research
-github: https://github.com/liang-hongtao/cooperative-rssi-loca
 ---
 
 As part of the research on embodied intelligence for electromagnetic spectrum management and control, this project organizes reusable algorithm code, experiment campaigns, baselines,
