@@ -1,0 +1,2 @@
+{%- assign cv_page = site.pages | where: "page_id", "cv" | first -%}
+href="{{ site.baseurl }}/assets/pdf/{{ site.active_lang }}/{{ cv_page.cv_pdf }}" download="{{ cv_page.cv_pdf }}" type="application/pdf"

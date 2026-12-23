@@ -60,7 +60,11 @@ ninja.data = [
           description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
           section: "{{ site.data[site.active_lang].strings.search.navigation }}",
           handler: () => {
+            {% if p.cv_pdf %}
+            document.getElementById("cv-download").click();
+            {% else %}
             window.location.href = "{{ url | prepend: lang | relative_url }}";
+            {% endif %}
           },
         },
       {%- endif -%}

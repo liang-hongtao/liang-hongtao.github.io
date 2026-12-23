@@ -1,6 +1,7 @@
 ---
 page_id: cv
 layout: cv
+cv_pdf: Hongtao-Liang-CV-ZH.pdf
 permalink: /cv/
 title: 简历
 nav: true

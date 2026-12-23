@@ -50,7 +50,7 @@ layout: default
                         {{ item.label }}
                       </a>
                     {% else %}
-                      <a class="sidebar-link-label" href="{{ item.url | relative_url }}">{{ item.label }}</a>
+                      <a class="sidebar-link-label" {% if item.url == '/cv/' %}{% include cv/download.liquid %}{% else %}href="{{ item.url | relative_url }}"{% endif %}>{{ item.label }}</a>
                     {% endif %}
                   {% else %}
                     <span class="sidebar-link-label">{{ item.label }}</span>

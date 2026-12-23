@@ -10,13 +10,8 @@ layout: default
         {{ page.title }}
         {% if page.cv_pdf %}
           <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: '/' | prepend: site.active_lang | prepend: '/assets/pdf/' | prepend: site.baseurl }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
+            {% include cv/download.liquid %}
+            aria-label="{{ page.title }} (PDF)"
             class="float-right"
           >
             <i class="fa-solid fa-file-pdf"></i>
@@ -62,13 +57,8 @@ layout: default
         {{ page.title }}
         {% if page.cv_pdf %}
           <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: '/' | prepend: site.active_lang | prepend: '/assets/pdf/' | prepend: site.baseurl }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
+            {% include cv/download.liquid %}
+            aria-label="{{ page.title }} (PDF)"
             class="float-right"
           >
             <i class="fa-solid fa-file-pdf"></i>
